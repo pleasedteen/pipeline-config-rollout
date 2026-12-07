@@ -1,0 +1,4 @@
+2026-12-01T08:00:00 INFO service boot ok
+2026-12-01T09:15:00 WARN queue slow consumer
+2026-12-02T10:00:00 ERROR disk retry exhausted on node-7
+2026-12-02T11:30:00 INFO batch scan finished files=128

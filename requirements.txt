@@ -1,0 +1,4 @@
+# 本项目仅使用 Python 3.9+ 标准库（sqlite3 / http.server / urllib / argparse ...），
+# 无需安装任何第三方依赖。
+#
+# 验证环境：Python 3.11 + SQLite 3.40（Linux）。

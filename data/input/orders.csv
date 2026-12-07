@@ -1,0 +1,5 @@
+order_id,customer,amount
+O-1001,Acme,120.50
+O-1002,Beta,80.00
+O-1003,Acme,250.25
+O-1004,Contoso,64.75
